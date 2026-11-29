@@ -26,7 +26,7 @@
   const readTheme = () => (store.get('theme') === 'light' ? 'light' : 'dark');
   const readLanguage = () => (['ko', 'Kor'].includes(store.get('language')) ? 'ko' : 'en');
 
-  const THEME_COLOR = { dark: '#121417', light: '#ffffff' };
+  const THEME_COLOR = { dark: '#0b0a08', light: '#fbf8f1' };
 
   const STRINGS = {
     en: {

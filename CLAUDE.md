@@ -49,11 +49,12 @@ New page ⇒ update every page's nav, the `.page-next` chain, and `sitemap.xml`.
 
 - Academic personal-homepage register: one readable column (`--shell` 920px), profile block with name/role/bio/links + photo on About, then News, Selected publications, interests, projects, education.
 - Typography: Source Serif 4 for headings, Source Sans 3 for body, Source Code Pro only for BibTeX. Korean falls back to Pretendard. Name in h1 as `<strong>First</strong> Last`.
-- One accent: scholarly blue (`--accent`). Hairline section rules (`.section-head` border-bottom), `--line-soft` between items, 6px radius on boxes, no shadows except the mobile menu.
+- Palette: black & gold. Dark (default) = warm black paper + gold `--accent`; light = ivory paper + darker antique gold (kept ≥ 4.5:1). Gold is the only accent. Hairline section rules (`.section-head` border-bottom with a short gold segment), `--line-soft` between items, 6px radius on boxes, no shadows except the mobile menu.
+- Identity: phonetics × speech AI. About has a "Phonetics × Speech AI" line above the name and a `.signal-figure` (waveform + TextGrid tier → frame embeddings for /spiːtʃ/). It is a hand-made schematic and its caption must keep saying "illustrative — not measured data".
 - Publications: year/venue chip (first span of `.pub-line`, or `.pub-venue-tag`), bold title, own name `.pub-self` bold + underlined, links as small outlined uppercase buttons.
 - Status badges: `.status` (outline), `.status--active` (filled tint), `.status--proposed` (dashed).
 - Avoid: neon, decorative gradients, glassmorphism, heavy animation, progress bars. No entrance animations; transitions respect `prefers-reduced-motion`.
-- Name IPA is `/dʒun.sʌ tʃʰwe/` (ㅈ = dʒ, ㅊ = tʃʰ). Favicon: white "JC" on the accent blue.
+- Name IPA is `/dʒun.sʌ tʃʰwe/` (ㅈ = dʒ, ㅊ = tʃʰ). Favicon: gold "JC" on black with a gold rim.
 
 ## CSS conventions
 

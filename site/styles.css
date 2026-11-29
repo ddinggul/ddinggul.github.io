@@ -4,7 +4,8 @@
    A quiet researcher's page in the tradition of
    academic personal sites: one readable column,
    a profile up top, news and publications listed
-   plainly, one scholarly-blue accent.
+   plainly. Black paper and one gold accent;
+   speech signal on one side, model on the other.
 
    Contents
      1. tokens           7. research
@@ -17,16 +18,16 @@
 
 /* ── 1. tokens ── */
 :root {
-  --paper: #ffffff;
-  --surface: #f6f7f9;
-  --ink: #1b1f24;
-  --muted: #4b525c;
-  --faint: #656c76;       /* ≥ 4.5:1 on paper and surface */
-  --line: #dde1e6;
-  --line-soft: #eceef1;
-  --accent: #1f56a6;      /* scholarly blue */
-  --accent-soft: rgba(31, 86, 166, 0.08);
-  --accent-line: rgba(31, 86, 166, 0.35);
+  --paper: #fbf8f1;       /* ivory */
+  --surface: #f2ede1;
+  --ink: #17140e;
+  --muted: #4a4336;
+  --faint: #6a604e;       /* ≥ 4.5:1 on paper and surface */
+  --line: #ddd4c1;
+  --line-soft: #ebe5d7;
+  --accent: #80600f;      /* antique gold (dark enough for text on ivory) */
+  --accent-soft: rgba(128, 96, 15, 0.09);
+  --accent-line: rgba(128, 96, 15, 0.4);
 
   --font-display: "Source Serif 4", "Pretendard Variable", Pretendard, Georgia, serif;
   --font-body: "Source Sans 3", "Pretendard Variable", Pretendard, ui-sans-serif, system-ui, sans-serif;
@@ -45,16 +46,16 @@
 }
 
 [data-theme="dark"] {
-  --paper: #121417;
-  --surface: #1a1d21;
-  --ink: #e7e9ec;
-  --muted: #b0b6be;
-  --faint: #8f969f;       /* ≥ 4.5:1 on paper and surface */
-  --line: #2c3036;
-  --line-soft: #22262b;
-  --accent: #82adf2;
-  --accent-soft: rgba(130, 173, 242, 0.1);
-  --accent-line: rgba(130, 173, 242, 0.4);
+  --paper: #0b0a08;       /* warm black */
+  --surface: #15130f;
+  --ink: #ece5d5;
+  --muted: #bcb3a1;
+  --faint: #968d7c;       /* ≥ 4.5:1 on paper and surface */
+  --line: #2a261f;
+  --line-soft: #1c1a15;
+  --accent: #d6b25e;      /* gold */
+  --accent-soft: rgba(214, 178, 94, 0.1);
+  --accent-line: rgba(214, 178, 94, 0.42);
 }
 
 /* ── 2. base ── */
@@ -427,6 +428,21 @@ main:focus { outline: none; }
   margin-bottom: 1.25rem;
   padding-bottom: 0.5rem;
   border-bottom: 1px solid var(--line);
+}
+
+.section-head {
+  position: relative;
+}
+
+/* a short gold segment on the hairline */
+.section-head::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 2.5rem;
+  height: 1px;
+  background: var(--accent);
 }
 
 .section-head h2 { margin-bottom: 0; }
@@ -964,11 +980,92 @@ main:focus { outline: none; }
   display: block;
 }
 
+/* "Phonetics × Speech AI" line above the name */
+.identity-line {
+  margin-bottom: 0.6rem;
+  font-size: var(--fs-xs);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+[data-language="ko"] .identity-line { letter-spacing: 0.04em; }
+
+.identity-x {
+  margin: 0 0.35em;
+  color: var(--faint);
+  font-weight: 400;
+}
+
+/* signature figure: waveform + TextGrid  →  frame embeddings (illustrative) */
+.signal-figure {
+  grid-column: 1 / -1;
+  margin: 0.5rem 0 0;
+  padding: 1rem 1.1rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.signal-panels {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.signal-panel { flex: 420 1 0; min-width: 0; }
+.signal-panel--model { flex-grow: 345; }
+
+.signal-label {
+  margin: 0 0 0.5rem;
+  color: var(--accent);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+[data-language="ko"] .signal-label { letter-spacing: 0; }
+
+.signal-arrow {
+  flex: none;
+  padding-top: 1.25rem;
+  color: var(--faint);
+  font-size: 1.25rem;
+}
+
+.signal-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.sig-wave {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.1;
+  stroke-linejoin: round;
+}
+
+.sig-axis { stroke: var(--line); stroke-width: 1; }
+.sig-bound { stroke: var(--faint); stroke-width: 1; stroke-dasharray: 2 3; }
+.sig-tier { fill: var(--paper); stroke: var(--line); stroke-width: 1; }
+.sig-cell { fill: var(--accent); }
+
+.sig-ipa {
+  fill: var(--ink);
+  font-family: var(--font-display);
+  font-size: 16px;
+  text-anchor: middle;
+}
+
+.signal-figure .object-caption { margin-top: 0.6rem; }
+
 /* drop an <img> in and the initials step aside */
 .profile-photo-wrap:has(img) .profile-initials { display: none; }
 
 .profile-initials {
-  color: var(--faint);
+  color: var(--accent);
   font-family: var(--font-display);
   font-size: 3.5rem;
   font-weight: 400;
@@ -1160,6 +1257,8 @@ main:focus { outline: none; }
 
   .profile-hero { grid-template-columns: minmax(0, 1fr); }
   .profile-photo-wrap { order: -1; width: 140px; margin: 0; }
+  .signal-panels { flex-direction: column; align-items: stretch; gap: 0.5rem; }
+  .signal-arrow { padding: 0; text-align: center; transform: rotate(90deg); }
   .link-rows a { grid-template-columns: 1fr; }
 
   .contact-links a { flex-wrap: wrap; }
@@ -1189,7 +1288,7 @@ main:focus { outline: none; }
     --faint: #555;
     --line: #bbb;
     --line-soft: #ddd;
-    --accent: #1a3f7a;
+    --accent: #6b4f0c;
     --accent-soft: transparent;
     --accent-line: #999;
     --label-col: 130px;
@@ -1212,6 +1311,7 @@ main:focus { outline: none; }
   .page-next,
   .hero-actions,
   .profile-photo-wrap,
+  .signal-figure,
   .no-print { display: none !important; }
 
   .hero,
