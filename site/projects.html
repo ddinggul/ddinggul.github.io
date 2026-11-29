@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title data-ko="프로젝트 — 최준서">Projects — Junseo Choi</title>
-  <meta name="description" content="Projects by Junseo Choi — research software (HYDAD), speech and language AI, and earlier academic projects in NLP and language learning." />
+  <meta name="description" content="Projects by Junseo Choi — research software (HYDAD), speech and language AI, English speaking-assessment apps, and earlier academic projects in NLP and language learning." />
   <link rel="canonical" href="https://ddinggul.github.io/projects.html" />
   <meta name="theme-color" content="#0a0908" />
 
@@ -168,6 +168,109 @@
                 <dd><ul class="inline-list"><li>Mel-spectrograms</li><li>TextGrid alignment</li><li>Contrastive learning</li></ul></dd>
                 <dt><span data-lang="en">status</span><span data-lang="ko">상태</span></dt>
                 <dd><span data-lang="en">Ongoing</span><span data-lang="ko">진행 중</span></dd>
+              </dl>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ── SPEAKING ASSESSMENT APPLICATIONS ── -->
+      <section class="project-group" id="speaking-assessment" aria-labelledby="group-speaking">
+        <div class="section-head">
+          <p class="tier-label">speaking assessment</p>
+          <h2 id="group-speaking">
+            <span data-lang="en">Speaking Assessment Applications</span>
+            <span data-lang="ko">영어 말하기 평가 애플리케이션</span>
+          </h2>
+          <p class="section-lede">
+            <span data-lang="en">Web applications that give English learners feedback on pronunciation, intonation, and spoken responses.</span>
+            <span data-lang="ko">영어 학습자의 발음, 억양, 말하기 답변에 피드백을 제공하는 웹 애플리케이션입니다.</span>
+          </p>
+        </div>
+        <ol class="plain-list">
+          <li class="project" id="speaking-ai">
+            <div class="project-side">
+              <span class="card-tag">
+                <span data-lang="en">pronunciation · web app</span>
+                <span data-lang="ko">발음 · 웹 앱</span>
+              </span>
+            </div>
+            <div>
+              <h3>Speaking AI</h3>
+              <p>
+                <span data-lang="en">A web app that evaluates English learners' pronunciation and intonation. It scores an uploaded recording with Azure pronunciation assessment (accuracy, fluency, completeness), highlights flagged words and phonemes, and plots the learner's mel-spectrogram-based contour against an average native-speaker reference for the selected sentence.</span>
+                <span data-lang="ko">영어 학습자의 발음과 억양을 평가하는 웹 앱입니다. 업로드한 음성을 Azure 발음 평가(정확도·유창성·완전성)로 채점하고, 문제가 감지된 단어와 음소를 표시하며, 선택한 문장에 대해 학습자의 멜 스펙트로그램 기반 곡선을 원어민 평균 곡선과 비교해 시각화합니다.</span>
+              </p>
+              <dl class="meta-list">
+                <dt><span data-lang="en">stack</span><span data-lang="ko">기술</span></dt>
+                <dd><ul class="inline-list"><li>FastAPI</li><li>Jinja2</li><li>Azure Speech SDK</li><li>librosa</li><li>Matplotlib</li></ul></dd>
+                <dt><span data-lang="en">repository</span><span data-lang="ko">저장소</span></dt>
+                <dd><a href="https://github.com/ddinggul/Speaking_AI" rel="noopener noreferrer">github.com/ddinggul/Speaking_AI</a></dd>
+              </dl>
+            </div>
+          </li>
+
+          <li class="project project--featured" id="speechup">
+            <div class="project-side">
+              <span class="card-tag">
+                <span data-lang="en">multimodal · capstone</span>
+                <span data-lang="ko">멀티모달 · 캡스톤</span>
+              </span>
+            </div>
+            <div>
+              <h3>
+                Speech Up
+                <span class="project-subtitle">
+                  <span data-lang="en">Hansung University Capstone Design, 2025</span>
+                  <span data-lang="ko">한성대학교 캡스톤디자인, 2025</span>
+                </span>
+              </h3>
+              <p>
+                <span data-lang="en">A multimodal speaking-practice system. The learner answers a randomly drawn question on camera; the recording is transcribed with Whisper, sentences are corrected by a LoRA-fine-tuned Llama 3.1 8B Instruct model, intonation is compared with L1 speakers through a contrastive mel-spectrogram encoder, and facial expression (VGG16) and head pose (MediaPipe) are analysed before the results are combined into final feedback.</span>
+                <span data-lang="ko">멀티모달 말하기 연습 시스템입니다. 학습자가 무작위로 뽑은 질문에 카메라 앞에서 답하면, Whisper로 음성을 전사하고, LoRA로 파인튜닝한 Llama 3.1 8B Instruct 모델로 문장을 교정하며, 대조 학습 기반 멜 스펙트로그램 인코더로 모어 화자와 억양을 비교하고, 표정(VGG16)과 머리 자세(MediaPipe)를 분석한 뒤 결과를 종합해 최종 피드백을 제공합니다.</span>
+              </p>
+              <dl class="meta-list">
+                <dt><span data-lang="en">award</span><span data-lang="ko">수상</span></dt>
+                <dd>
+                  <span data-lang="en">Grand Prize, 2025 Hansung University Capstone Design</span>
+                  <span data-lang="ko">2025 한성대학교 캡스톤디자인 대상</span>
+                </dd>
+                <dt><span data-lang="en">role</span><span data-lang="ko">담당</span></dt>
+                <dd>
+                  <span data-lang="en">Built the speech model and the language model in full</span>
+                  <span data-lang="ko">음성 모델과 언어 모델 전체 담당</span>
+                </dd>
+                <dt><span data-lang="en">publication</span><span data-lang="ko">논문</span></dt>
+                <dd>
+                  <a href="publications.html#cho2025interview"><span data-lang="en">Design and Implementation of a Real-Time Multimodal System for English Interview Coaching</span><span data-lang="ko">실시간 멀티모달 영어 면접 컨설팅 시스템의 설계 및 구현</span></a>
+                  <span data-lang="en">(ACK 2025)</span><span data-lang="ko">(ACK 2025)</span>
+                </dd>
+                <dt><span data-lang="en">stack</span><span data-lang="ko">기술</span></dt>
+                <dd><ul class="inline-list"><li>FastAPI</li><li>PyTorch</li><li>Whisper</li><li>Llama 3.1 + LoRA (PEFT)</li><li>OpenCV</li><li>MediaPipe</li></ul></dd>
+                <dt><span data-lang="en">repository</span><span data-lang="ko">저장소</span></dt>
+                <dd><a href="https://github.com/ddinggul/SpeechUp" rel="noopener noreferrer">github.com/ddinggul/SpeechUp</a></dd>
+              </dl>
+            </div>
+          </li>
+
+          <li class="project" id="toefl-speaking">
+            <div class="project-side">
+              <span class="card-tag">
+                <span data-lang="en">assessment · llm</span>
+                <span data-lang="ko">평가 · llm</span>
+              </span>
+            </div>
+            <div>
+              <h3>TOEFL Speaking Evaluation System</h3>
+              <p>
+                <span data-lang="en">An automated scoring system for TOEFL-style speaking responses. Naver Clova Speech provides transcription and pronunciation and fluency scores; an OpenAI GPT model evaluates content and grammar and writes feedback. Includes a timed exam mode for independent and integrated tasks.</span>
+                <span data-lang="ko">TOEFL 형식의 말하기 답변을 자동으로 채점하는 시스템입니다. Naver Clova Speech로 음성 인식과 발음·유창성 점수를 얻고, OpenAI GPT 모델이 내용과 문법을 평가해 피드백을 작성합니다. 독립형·통합형 문제를 위한 시간 제한 모의고사 모드를 포함합니다.</span>
+              </p>
+              <dl class="meta-list">
+                <dt><span data-lang="en">stack</span><span data-lang="ko">기술</span></dt>
+                <dd><ul class="inline-list"><li>FastAPI</li><li>React</li><li>TypeScript</li><li>Clova Speech</li><li>OpenAI API</li><li>Docker</li><li>Kubernetes</li></ul></dd>
+                <dt><span data-lang="en">repository</span><span data-lang="ko">저장소</span></dt>
+                <dd><a href="https://github.com/ddinggul/EDA_CAP" rel="noopener noreferrer">github.com/ddinggul/EDA_CAP</a></dd>
               </dl>
             </div>
           </li>

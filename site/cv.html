@@ -197,6 +197,7 @@
           </p>
           <p class="timeline-meta">
             <a href="https://doi.org/10.3745/PKIPS.Y2025M11A.580" rel="noopener noreferrer">doi:10.3745/PKIPS.Y2025M11A.580</a>
+            · <a href="projects.html#speechup"><span data-lang="en">project: Speech Up</span><span data-lang="ko">프로젝트: Speech Up</span></a>
           </p>
         </article>
       </div>
@@ -228,6 +229,33 @@
             <span data-lang="en">L1 and L2 prosodic patterns analysed with mel-spectrograms, TextGrid-based alignment, and contrastive learning.</span>
             <span data-lang="ko">멜 스펙트로그램, TextGrid 기반 정렬, 대조 학습을 활용한 모어 화자·제2언어 학습자의 운율 패턴 분석.</span>
           </p>
+        </article>
+        <article class="timeline-item">
+          <span class="card-tag">assessment · llm</span>
+          <h3><a href="projects.html#toefl-speaking">TOEFL Speaking Evaluation System</a></h3>
+          <p class="timeline-text">
+            <span data-lang="en">Automated scoring of TOEFL-style speaking responses with Clova Speech (transcription, pronunciation, fluency) and an OpenAI GPT model (content, grammar, feedback).</span>
+            <span data-lang="ko">Clova Speech(음성 인식·발음·유창성)와 OpenAI GPT 모델(내용·문법·피드백)을 활용한 TOEFL 형식 말하기 답변 자동 채점.</span>
+          </p>
+          <p class="timeline-meta">FastAPI · React · TypeScript</p>
+        </article>
+        <article class="timeline-item">
+          <span class="card-tag">multimodal</span>
+          <h3><a href="projects.html#speechup">Speech Up</a></h3>
+          <p class="timeline-text">
+            <span data-lang="en">Multimodal speaking-practice system: Whisper transcription, LoRA-fine-tuned Llama 3.1 sentence correction, contrastive mel-encoder intonation comparison, and facial-expression and head-pose analysis. Grand Prize, 2025 Hansung University Capstone Design; published at <a href="publications.html#cho2025interview">ACK 2025</a>. Built the speech model and the language model in full.</span>
+            <span data-lang="ko">Whisper 전사, LoRA 파인튜닝 Llama 3.1 문장 교정, 대조 학습 멜 인코더 기반 억양 비교, 표정·머리 자세 분석을 결합한 멀티모달 말하기 연습 시스템. 2025 한성대학교 캡스톤디자인 대상, <a href="publications.html#cho2025interview">ACK 2025</a> 논문 게재. 음성 모델과 언어 모델 전체 담당.</span>
+          </p>
+          <p class="timeline-meta">FastAPI · PyTorch · Whisper · Llama 3.1</p>
+        </article>
+        <article class="timeline-item">
+          <span class="card-tag">pronunciation</span>
+          <h3><a href="projects.html#speaking-ai">Speaking AI</a></h3>
+          <p class="timeline-text">
+            <span data-lang="en">Pronunciation and intonation feedback web app: Azure pronunciation assessment, flagged-phoneme highlighting, and mel-based contour comparison with a native-speaker reference.</span>
+            <span data-lang="ko">Azure 발음 평가, 문제 음소 표시, 원어민 기준과의 멜 기반 억양 곡선 비교를 제공하는 발음·억양 피드백 웹 앱.</span>
+          </p>
+          <p class="timeline-meta">FastAPI · Azure Speech SDK · librosa</p>
         </article>
         <article class="timeline-item">
           <span class="card-tag">nlp</span>
@@ -283,7 +311,7 @@
 
     <!-- ── AWARDS & SCHOLARSHIPS (hidden until filled) ──
          항목 형식: <article class="timeline-item"><span class="card-tag">YYYY</span><h3>Award name</h3><p class="timeline-meta">Granting body</p></article> -->
-    <section class="cv-block" id="cv-awards" aria-labelledby="cv-awards-title" hidden>
+    <section class="cv-block" id="cv-awards" aria-labelledby="cv-awards-title">
       <div class="section-head">
         <p class="tier-label">awards</p>
         <h2 id="cv-awards-title">
@@ -291,7 +319,19 @@
           <span data-lang="ko">수상 및 장학</span>
         </h2>
       </div>
-      <div class="profile-timeline"></div>
+      <div class="profile-timeline">
+        <article class="timeline-item">
+          <span class="card-tag">2025</span>
+          <h3>
+            <span data-lang="en">Grand Prize, Capstone Design</span>
+            <span data-lang="ko">캡스톤디자인 대상</span>
+          </h3>
+          <p class="timeline-meta">
+            <span data-lang="en">Hansung University · for <a href="projects.html#speechup">Speech Up</a></span>
+            <span data-lang="ko">한성대학교 · <a href="projects.html#speechup">Speech Up</a></span>
+          </p>
+        </article>
+      </div>
     </section>
 
   </section>
