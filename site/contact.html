@@ -1,45 +1,57 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-ko="연락처 — 최준서">Contact — Junseo Choi</title>
   <meta name="description" content="Contact Junseo Choi — email, GitHub, and social links." />
-  <title>Contact — Junseo Choi</title>
+  <link rel="canonical" href="https://ddinggul.github.io/contact.html" />
+  <meta name="theme-color" content="#0a0908" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Junseo Choi" />
+  <meta property="og:title" content="Contact — Junseo Choi" />
+  <meta property="og:description" content="Get in touch about research or collaboration." />
+  <meta property="og:url" content="https://ddinggul.github.io/contact.html" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta name="twitter:card" content="summary" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&family=Gowun+Batang:wght@400;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet" />
 
-  <link rel="icon" href="favicon.svg" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="styles.css" />
+  <script src="app.js"></script>
 </head>
 <body>
-<a class="skip-link" href="#contact">Skip to main content</a>
+<a class="skip-link" href="#main"><span data-lang="en">Skip to main content</span><span data-lang="ko">본문으로 건너뛰기</span></a>
 
 <header class="site-header">
-  <a class="brand" href="index.html" aria-label="Junseo Choi home">
+  <a class="brand" href="index.html" aria-label="Junseo Choi — home">
     Junseo Choi <span class="brand-ipa" aria-hidden="true">/tɕun.sʌ tɕʰwe/</span>
   </a>
 
-  <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
-    menu
-  </button>
+  <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">menu</button>
 
-  <nav class="site-nav" id="site-nav">
+  <nav class="site-nav" id="site-nav" aria-label="Main">
     <a href="index.html">About</a>
     <a href="research.html">Research</a>
     <a href="projects.html">Projects</a>
+    <a href="publications.html">Publications</a>
     <a href="skills.html">Skills</a>
+    <a href="cv.html">CV</a>
     <a href="contact.html" aria-current="page">Contact</a>
     <div class="nav-controls">
-      <button class="icon-button" id="language-toggle" type="button" aria-label="Toggle language">Eng</button>
+      <button class="icon-button" id="language-toggle" type="button" aria-label="Switch language">Eng</button>
       <button class="icon-button" id="theme-toggle" type="button" aria-label="Toggle theme"></button>
     </div>
   </nav>
 </header>
 
-<main id="contact">
+<main id="main" tabindex="-1">
 
   <!-- ── PAGE HERO ── -->
   <section class="hero page-hero">
@@ -58,22 +70,28 @@
   </section>
 
   <!-- ── CONTACT LINKS ── -->
-  <section class="section contact-section">
+  <section class="section contact-section" aria-label="Contact links">
     <div class="contact-links">
-      <a href="mailto:litterrariuschwy@gmail.com">email</a>
-      <a href="https://github.com/ddinggul">github</a>
-      <a href="https://www.instagram.com/2dinggul_myroom">instagram</a>
+      <a href="mailto:lingjun2620@gmail.com">
+        email
+        <span class="contact-handle">lingjun2620@gmail.com</span>
+      </a>
+      <a href="https://github.com/ddinggul" rel="noopener noreferrer">
+        github
+        <span class="contact-handle">@ddinggul</span>
+      </a>
+      <a href="https://www.instagram.com/2dinggul_myroom" rel="noopener noreferrer">
+        instagram
+        <span class="contact-handle">@2dinggul_myroom</span>
+      </a>
     </div>
   </section>
 
 </main>
 
-<!-- ── FOOTER ── -->
 <footer class="site-footer">
-  <span>© <span id="year"></span> Junseo Choi</span>
+  <span>© <span id="year">2026</span> Junseo Choi</span>
   <span>html · css · js</span>
 </footer>
-
-<script src="app.js"></script>
 </body>
 </html>

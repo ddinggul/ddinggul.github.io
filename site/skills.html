@@ -1,45 +1,57 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Technical skills of Junseo Choi — Python, PyTorch, Praat, speech processing, and backend development." />
-  <title>Skills — Junseo Choi</title>
+  <title data-ko="기술 스택 — 최준서">Skills — Junseo Choi</title>
+  <meta name="description" content="Technical skills of Junseo Choi — speech analysis (Praat, TextGrid, librosa), Python, PyTorch, and web development." />
+  <link rel="canonical" href="https://ddinggul.github.io/skills.html" />
+  <meta name="theme-color" content="#0a0908" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Junseo Choi" />
+  <meta property="og:title" content="Skills — Junseo Choi" />
+  <meta property="og:description" content="Speech analysis, programming, machine learning, and web development tools — laid out tier by tier, like a TextGrid." />
+  <meta property="og:url" content="https://ddinggul.github.io/skills.html" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta name="twitter:card" content="summary" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&family=Gowun+Batang:wght@400;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet" />
 
-  <link rel="icon" href="favicon.svg" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="styles.css" />
+  <script src="app.js"></script>
 </head>
 <body>
-<a class="skip-link" href="#skills">Skip to main content</a>
+<a class="skip-link" href="#main"><span data-lang="en">Skip to main content</span><span data-lang="ko">본문으로 건너뛰기</span></a>
 
 <header class="site-header">
-  <a class="brand" href="index.html" aria-label="Junseo Choi home">
+  <a class="brand" href="index.html" aria-label="Junseo Choi — home">
     Junseo Choi <span class="brand-ipa" aria-hidden="true">/tɕun.sʌ tɕʰwe/</span>
   </a>
 
-  <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
-    menu
-  </button>
+  <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">menu</button>
 
-  <nav class="site-nav" id="site-nav">
+  <nav class="site-nav" id="site-nav" aria-label="Main">
     <a href="index.html">About</a>
     <a href="research.html">Research</a>
     <a href="projects.html">Projects</a>
+    <a href="publications.html">Publications</a>
     <a href="skills.html" aria-current="page">Skills</a>
+    <a href="cv.html">CV</a>
     <a href="contact.html">Contact</a>
     <div class="nav-controls">
-      <button class="icon-button" id="language-toggle" type="button" aria-label="Toggle language">Eng</button>
+      <button class="icon-button" id="language-toggle" type="button" aria-label="Switch language">Eng</button>
       <button class="icon-button" id="theme-toggle" type="button" aria-label="Toggle theme"></button>
     </div>
   </nav>
 </header>
 
-<main id="skills">
+<main id="main" tabindex="-1">
 
   <!-- ── PAGE HERO ── -->
   <section class="hero page-hero">
@@ -54,75 +66,126 @@
     </p>
   </section>
 
+  <!--
+    ── 기술 추가 방법 ──
+    해당 tier의 <ul class="tg-intervals"> 안에 <li>이름</li>을 추가하세요.
+    숙련도(%·막대)는 표시하지 않습니다.
+    `hidden` 속성이 붙은 tier는 아직 확인된 항목이 없어 숨겨 둔 것입니다.
+    항목을 채운 뒤 hidden 을 지우면 화면에 나타나고, tier 번호는 자동으로 다시 매겨집니다.
+  -->
+
   <!-- ── SKILL TIERS ── -->
-  <section class="section">
+  <section class="section" aria-label="Skills by category">
     <div class="textgrid">
+
       <div class="tg-row">
-        <span class="tg-tier">programming</span>
-        <div class="tg-intervals">
-          <span>Python</span>
-          <span>SQL</span>
-          <span>Markdown</span>
-          <span>MATLAB</span>
-          <span>Java</span>
-        </div>
+        <h2 class="tg-tier">
+          <span data-lang="en">Phonetics &amp; speech analysis</span>
+          <span data-lang="ko">음성학 · 음성 분석</span>
+        </h2>
+        <ul class="tg-intervals">
+          <li>Praat</li>
+          <li>TextGrid</li>
+          <li>librosa</li>
+          <li>torchaudio</li>
+        </ul>
       </div>
 
       <div class="tg-row">
-        <span class="tg-tier">ML/DL</span>
-        <div class="tg-intervals">
-          <span>PyTorch</span>
-          <span>Transformers</span>
-        </div>
+        <h2 class="tg-tier">
+          <span data-lang="en">Programming languages</span>
+          <span data-lang="ko">프로그래밍 언어</span>
+        </h2>
+        <ul class="tg-intervals">
+          <li>Python</li>
+          <li>Java</li>
+          <li>MATLAB</li>
+          <li>Markdown</li>
+        </ul>
       </div>
 
       <div class="tg-row">
-        <span class="tg-tier">speech</span>
-        <div class="tg-intervals">
-          <span>Praat</span>
-          <span>TextGrid</span>
-          <span>librosa</span>
-          <span>torchaudio</span>
-        </div>
+        <h2 class="tg-tier">
+          <span data-lang="en">Machine learning &amp; deep learning</span>
+          <span data-lang="ko">머신러닝 · 딥러닝</span>
+        </h2>
+        <ul class="tg-intervals">
+          <li>PyTorch</li>
+          <li>Transformers</li>
+        </ul>
+      </div>
+
+      <div class="tg-row" hidden>
+        <h2 class="tg-tier">
+          <span data-lang="en">Natural language processing</span>
+          <span data-lang="ko">자연어처리</span>
+        </h2>
+        <ul class="tg-intervals">
+          <!-- <li>…</li> -->
+        </ul>
       </div>
 
       <div class="tg-row">
-        <span class="tg-tier">backend</span>
-        <div class="tg-intervals">
-          <span>Flask</span>
-          <span>FastAPI</span>
-          <span>Spring</span>
-        </div>
+        <h2 class="tg-tier">
+          <span data-lang="en">Web development</span>
+          <span data-lang="ko">웹 개발</span>
+        </h2>
+        <ul class="tg-intervals">
+          <li>Flask</li>
+          <li>FastAPI</li>
+          <li>Spring</li>
+        </ul>
       </div>
 
       <div class="tg-row">
-        <span class="tg-tier">tools</span>
-        <div class="tg-intervals">
-          <span>Git</span>
-          <span>GitHub</span>
-          <span>IntelliJ</span>
-          <span>PyCharm</span>
-        </div>
+        <h2 class="tg-tier">
+          <span data-lang="en">Databases &amp; infrastructure</span>
+          <span data-lang="ko">데이터베이스 · 인프라</span>
+        </h2>
+        <ul class="tg-intervals">
+          <li>SQL</li>
+        </ul>
       </div>
+
+      <div class="tg-row" hidden>
+        <h2 class="tg-tier">
+          <span data-lang="en">Research &amp; statistical methods</span>
+          <span data-lang="ko">연구 · 통계 방법론</span>
+        </h2>
+        <ul class="tg-intervals">
+          <!-- <li>…</li> -->
+        </ul>
+      </div>
+
+      <div class="tg-row">
+        <h2 class="tg-tier">
+          <span data-lang="en">Development tools</span>
+          <span data-lang="ko">개발 도구</span>
+        </h2>
+        <ul class="tg-intervals">
+          <li>Git</li>
+          <li>GitHub</li>
+          <li>IntelliJ</li>
+          <li>PyCharm</li>
+        </ul>
+      </div>
+
     </div>
   </section>
 
   <!-- ── NEXT ── -->
   <section class="section page-next">
-    <a class="text-link" href="contact.html">
-      <span data-lang="en">next · contact →</span>
-      <span data-lang="ko">다음 · 연락처 →</span>
+    <a class="text-link" href="cv.html">
+      <span data-lang="en">next · cv →</span>
+      <span data-lang="ko">다음 · 이력 →</span>
     </a>
   </section>
 
 </main>
 
-<!-- ── FOOTER ── -->
 <footer class="site-footer">
-  <span>© <span id="year"></span> Junseo Choi</span>
+  <span>© <span id="year">2026</span> Junseo Choi</span>
   <span>html · css · js</span>
 </footer>
-
-<script src="app.js"></script>
 </body>
 </html>

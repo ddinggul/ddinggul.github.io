@@ -1,45 +1,57 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Research interests of Junseo Choi — prosody, speech representation, L1–L2 speech, and NLP for language learning." />
-  <title>Research — Junseo Choi</title>
+  <title data-ko="연구 — 최준서">Research — Junseo Choi</title>
+  <meta name="description" content="Research interests of Junseo Choi — phonetics and speech science, speech AI and engineering, computational linguistics, and research software engineering." />
+  <link rel="canonical" href="https://ddinggul.github.io/research.html" />
+  <meta name="theme-color" content="#0a0908" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Junseo Choi" />
+  <meta property="og:title" content="Research — Junseo Choi" />
+  <meta property="og:description" content="Phonetics and speech science, speech AI and engineering, computational linguistics, and research software engineering." />
+  <meta property="og:url" content="https://ddinggul.github.io/research.html" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta name="twitter:card" content="summary" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&family=Gowun+Batang:wght@400;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet" />
 
-  <link rel="icon" href="favicon.svg" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="styles.css" />
+  <script src="app.js"></script>
 </head>
 <body>
-<a class="skip-link" href="#research">Skip to main content</a>
+<a class="skip-link" href="#main"><span data-lang="en">Skip to main content</span><span data-lang="ko">본문으로 건너뛰기</span></a>
 
 <header class="site-header">
-  <a class="brand" href="index.html" aria-label="Junseo Choi home">
+  <a class="brand" href="index.html" aria-label="Junseo Choi — home">
     Junseo Choi <span class="brand-ipa" aria-hidden="true">/tɕun.sʌ tɕʰwe/</span>
   </a>
 
-  <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
-    menu
-  </button>
+  <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">menu</button>
 
-  <nav class="site-nav" id="site-nav">
+  <nav class="site-nav" id="site-nav" aria-label="Main">
     <a href="index.html">About</a>
     <a href="research.html" aria-current="page">Research</a>
     <a href="projects.html">Projects</a>
+    <a href="publications.html">Publications</a>
     <a href="skills.html">Skills</a>
+    <a href="cv.html">CV</a>
     <a href="contact.html">Contact</a>
     <div class="nav-controls">
-      <button class="icon-button" id="language-toggle" type="button" aria-label="Toggle language">Eng</button>
+      <button class="icon-button" id="language-toggle" type="button" aria-label="Switch language">Eng</button>
       <button class="icon-button" id="theme-toggle" type="button" aria-label="Toggle theme"></button>
     </div>
   </nav>
 </header>
 
-<main id="research">
+<main id="main" tabindex="-1">
 
   <!-- ── PAGE HERO ── -->
   <section class="hero page-hero">
@@ -54,8 +66,102 @@
     </p>
   </section>
 
-  <!-- ── RESEARCH INTERESTS ── -->
-  <section class="section">
+  <!-- ── AREAS OF INTEREST ── -->
+  <section class="section" id="areas" aria-labelledby="areas-title">
+    <div class="section-head">
+      <p class="tier-label">areas</p>
+      <h2 id="areas-title">
+        <span data-lang="en">Areas of interest</span>
+        <span data-lang="ko">관심 분야</span>
+      </h2>
+      <p class="section-lede">
+        <span data-lang="en">The fields I study and follow. These are interests, not completed work — ongoing and proposed research are listed separately below.</span>
+        <span data-lang="ko">공부하고 관심을 두고 있는 분야입니다. 완료된 연구 실적이 아니며, 진행 중이거나 계획 중인 연구는 아래에 따로 정리했습니다.</span>
+      </p>
+    </div>
+
+    <div class="interest-index">
+      <article class="interest">
+        <p class="research-key">phonetics</p>
+        <h3>
+          <span data-lang="en">Phonetics &amp; Speech Science</span>
+          <span data-lang="ko">음성학 · 음성과학</span>
+        </h3>
+        <p>
+          <span data-lang="en">How speech sounds are produced, which acoustic cues they carry, and how listeners use those cues — with particular attention to prosody and intonation.</span>
+          <span data-lang="ko">말소리가 어떻게 산출되고, 어떤 음향 단서를 지니며, 청자가 그 단서를 어떻게 활용하는지에 관심이 있습니다. 특히 운율과 억양에 주목합니다.</span>
+        </p>
+        <ul class="topic-list">
+          <li><span data-lang="en">Acoustic Phonetics</span><span data-lang="ko">음향음성학</span></li>
+          <li><span data-lang="en">Prosody and Intonation</span><span data-lang="ko">운율과 억양</span></li>
+          <li><span data-lang="en">Speech Production</span><span data-lang="ko">말소리 산출</span></li>
+          <li><span data-lang="en">Speech Perception</span><span data-lang="ko">말소리 지각</span></li>
+        </ul>
+      </article>
+
+      <article class="interest">
+        <p class="research-key">speech ai</p>
+        <h3>
+          <span data-lang="en">Speech AI &amp; Engineering</span>
+          <span data-lang="ko">Speech AI · 음성 공학</span>
+        </h3>
+        <p>
+          <span data-lang="en">How neural speech models learn and use phonetic information — from self-supervised representations to recognition and synthesis systems.</span>
+          <span data-lang="ko">자기지도 표상부터 음성 인식·합성 시스템까지, 신경망 음성 모델이 음성학적 정보를 어떻게 학습하고 활용하는지에 관심이 있습니다.</span>
+        </p>
+        <ul class="topic-list">
+          <li><span data-lang="en">Self-Supervised Speech Representation Learning</span><span data-lang="ko">자기지도 음성 표상 학습</span></li>
+          <li><span data-lang="en">Automatic Speech Recognition</span><span data-lang="ko">자동 음성 인식</span></li>
+          <li><span data-lang="en">Text-to-Speech</span><span data-lang="ko">음성 합성 (TTS)</span></li>
+          <li><span data-lang="en">Deep Learning for Speech Processing</span><span data-lang="ko">음성 처리를 위한 딥러닝</span></li>
+        </ul>
+      </article>
+
+      <article class="interest">
+        <p class="research-key">comp. ling.</p>
+        <h3>
+          <span data-lang="en">Computational Linguistics</span>
+          <span data-lang="ko">전산언어학</span>
+        </h3>
+        <p>
+          <span data-lang="en">Quantitative and computational approaches to language data, using corpora and NLP methods to address linguistic questions.</span>
+          <span data-lang="ko">코퍼스와 자연어처리 방법을 활용해 언어 데이터를 정량적·계산적으로 분석하는 접근에 관심이 있습니다.</span>
+        </p>
+        <ul class="topic-list">
+          <li><span data-lang="en">Corpus Linguistics</span><span data-lang="ko">코퍼스 언어학</span></li>
+          <li><span data-lang="en">Natural Language Processing</span><span data-lang="ko">자연어처리</span></li>
+          <li><span data-lang="en">Linguistic Data Analysis</span><span data-lang="ko">언어 데이터 분석</span></li>
+        </ul>
+      </article>
+
+      <article class="interest">
+        <p class="research-key">rse</p>
+        <h3>
+          <span data-lang="en">Research Software Engineering</span>
+          <span data-lang="ko">연구 소프트웨어 공학</span>
+        </h3>
+        <p>
+          <span data-lang="en">Building the infrastructure research depends on: tools for managing, analysing, and sharing speech and articulatory data.</span>
+          <span data-lang="ko">연구를 뒷받침하는 인프라, 즉 음성·조음 데이터를 관리하고 분석하고 공유하기 위한 도구를 만드는 일에 관심이 있습니다.</span>
+        </p>
+        <ul class="topic-list">
+          <li><span data-lang="en">Speech Data Management</span><span data-lang="ko">음성 데이터 관리</span></li>
+          <li><span data-lang="en">Acoustic and Articulatory Data Analysis</span><span data-lang="ko">음향 · 조음 데이터 분석</span></li>
+          <li><span data-lang="en">Scientific Software Development</span><span data-lang="ko">연구용 소프트웨어 개발</span></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ── CURRENT FOCUS ── -->
+  <section class="section" id="focus" aria-labelledby="focus-title">
+    <div class="section-head">
+      <p class="tier-label">focus</p>
+      <h2 id="focus-title">
+        <span data-lang="en">Current focus</span>
+        <span data-lang="ko">현재 주목하는 주제</span>
+      </h2>
+    </div>
     <div class="research-list">
       <article class="research-item">
         <p class="research-key">prosody</p>
@@ -101,21 +207,86 @@
     </div>
   </section>
 
-  <!-- ── ACADEMIC ACTIVITY ── -->
-  <section class="section" id="academic-activity">
+  <!-- ── ONGOING WORK ── -->
+  <section class="section" id="ongoing" aria-labelledby="ongoing-title">
+    <div class="section-head">
+      <p class="tier-label">in progress</p>
+      <h2 id="ongoing-title">
+        <span data-lang="en">Ongoing work</span>
+        <span data-lang="ko">진행 중인 작업</span>
+      </h2>
+      <p class="section-lede">
+        <span data-lang="en">Projects currently under way. No results are reported here until they are complete.</span>
+        <span data-lang="ko">현재 진행 중인 프로젝트입니다. 결과는 완료된 후에 정리합니다.</span>
+      </p>
+    </div>
+    <div class="profile-timeline">
+      <article class="timeline-item">
+        <span class="status status--active"><span data-lang="en">ongoing</span><span data-lang="ko">진행 중</span></span>
+        <h3><a href="projects.html#prosody-contrastive">Prosody Analysis with Contrastive Learning</a></h3>
+        <p class="timeline-text">
+          <span data-lang="en">Analysis of L1 and L2 prosodic patterns using mel-spectrograms, TextGrid-based alignment, and contrastive learning.</span>
+          <span data-lang="ko">멜 스펙트로그램, TextGrid 기반 정렬, 대조 학습을 활용해 모어 화자와 제2언어 학습자의 운율 패턴을 분석합니다.</span>
+        </p>
+      </article>
+      <article class="timeline-item">
+        <span class="status status--active"><span data-lang="en">in development</span><span data-lang="ko">개발 중</span></span>
+        <h3><a href="projects.html#hydad">HYDAD — Hanyang Data Analysis Database</a></h3>
+        <p class="timeline-text">
+          <span data-lang="en">Research software for managing, searching, visualizing, and analyzing speech and articulatory data.</span>
+          <span data-lang="ko">음성 및 조음 데이터를 관리·검색·시각화·분석하기 위한 연구용 소프트웨어입니다.</span>
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ── PROPOSED RESEARCH DIRECTION ── -->
+  <section class="section" id="direction" aria-labelledby="direction-title">
+    <div class="section-head">
+      <p class="tier-label">direction</p>
+      <h2 id="direction-title">
+        <span data-lang="en">Research direction</span>
+        <span data-lang="ko">연구 방향</span>
+      </h2>
+    </div>
+    <article class="direction ticked">
+      <div class="direction-head">
+        <span class="status status--proposed"><span data-lang="en">proposed research</span><span data-lang="ko">연구 계획</span></span>
+        <span class="card-tag">
+          <span data-lang="en">self-supervised models · korean stops</span>
+          <span data-lang="ko">자기지도 모델 · 한국어 폐쇄음</span>
+        </span>
+      </div>
+      <p class="direction-question">
+        <span data-lang="en">How do self-supervised speech models represent acoustic cues associated with Korean stop contrasts across different speaking conditions?</span>
+        <span data-lang="ko">자기지도 학습 음성 모델은 서로 다른 발화 조건에서 한국어 폐쇄음 대립과 관련된 음향 단서를 어떻게 표상하는가?</span>
+      </p>
+      <p class="direction-note">
+        <span data-lang="en">This is a proposed direction, not a completed study. No experiments, results, or publications are reported here.</span>
+        <span data-lang="ko">계획 단계의 연구 방향이며, 완료된 연구가 아닙니다. 이 페이지에 실험·결과·논문은 포함되어 있지 않습니다.</span>
+      </p>
+    </article>
+  </section>
+
+  <!-- ── PUBLICATIONS POINTER ── -->
+  <section class="section" id="academic-activity" aria-labelledby="activity-title">
     <div class="section-head">
       <p class="tier-label">academic</p>
-      <h2>
+      <h2 id="activity-title">
         <span data-lang="en">Presentations &amp; publications</span>
         <span data-lang="ko">발표 및 논문</span>
       </h2>
     </div>
     <div class="profile-timeline">
       <article class="timeline-item">
-        <span class="card-tag">—</span>
-        <p class="timeline-placeholder">
-          <span data-lang="en">Updates coming soon.</span>
-          <span data-lang="ko">내용을 정리해 업데이트할 예정입니다.</span>
+        <span class="card-tag">2025</span>
+        <h3><a href="publications.html#cho2025interview"><span data-lang="en">Design and Implementation of a Real-Time Multimodal System for English Interview Coaching</span><span data-lang="ko">실시간 멀티모달 영어 면접 컨설팅 시스템의 설계 및 구현</span></a></h3>
+        <p class="timeline-text">
+          <span data-lang="en">Cho, J., <strong>Choi, J.</strong>, &amp; Kang, M. <em>Proceedings of the Annual Conference of KIPS (ACK 2025)</em>, 32(2), 580–581. Video presentation.</span>
+          <span data-lang="ko">조준성, <strong>최준서</strong>, 강미선. <em>ACK 2025 학술발표대회 논문집</em>, 32(2), 580–581. 동영상 발표.</span>
+        </p>
+        <p class="timeline-meta">
+          <a href="https://doi.org/10.3745/PKIPS.Y2025M11A.580" rel="noopener noreferrer">doi:10.3745/PKIPS.Y2025M11A.580</a>
         </p>
       </article>
     </div>
@@ -131,12 +302,9 @@
 
 </main>
 
-<!-- ── FOOTER ── -->
 <footer class="site-footer">
-  <span>© <span id="year"></span> Junseo Choi</span>
+  <span>© <span id="year">2026</span> Junseo Choi</span>
   <span>html · css · js</span>
 </footer>
-
-<script src="app.js"></script>
 </body>
 </html>
